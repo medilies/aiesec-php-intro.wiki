@@ -1,3 +1,7 @@
+
+![image](https://github.com/medilies/aiesec-php-intro/assets/35309918/0b7df0af-614f-470d-987d-f632dd6d5c55)
+
+
 ## Types
 
 ### Booleans
